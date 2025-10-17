@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ca.ilozue.listycity","l":"City"},{"p":"ca.ilozue.listycity","l":"CityList"},{"p":"ca.ilozue.listycity","l":"MainActivity"}];updateSearchResults();
